@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 가상환경
+.venv/
+venv/
+.env
+
+# VS Code
+.vscode/
+
+# 데이터베이스
+*.duckdb
+*.duckdb.wal
+*.db
+
+# 테스트용 회원 데이터베이스만 포함
+!/members.duckdb
+
+# CSV 원본
+*.csv
+
+# 개인 학습 자료
+SQL_기초/
+
+# Windows
+Thumbs.db
+desktop.ini
